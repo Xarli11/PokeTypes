@@ -5,7 +5,8 @@ Features pendientes de implementar. Ordenadas por impacto estimado.
 Las tareas activas están en Linear; no añadas tareas aquí. Conciliado el 2026-12-28.
 
 - `ENG-n`: tarea activa. Su estado y sus criterios están solo en la issue; aquí queda el contexto técnico.
-- **Sin clasificar**: propuesta conservada, sin issue y sin decisión de hacerla, aplazarla o descartarla.
+- **Aplazada**: propuesta conservada sin issue ni decisión de desarrollo. Clasificadas el 2026-12-28.
+- **Posible solape con PokeStudio**: PokeStudio ya cubre o prevé algo parecido. Antes de retomarla, decidir en cuál de los dos productos debe estar.
 
 ---
 
@@ -38,7 +39,7 @@ Jolly Nature
 
 ## 2. Modo Comparación (A vs B)
 
-**Seguimiento:** Sin clasificar.
+**Seguimiento:** Aplazada. Posible solape con PokeStudio: su comparador ya enfrenta de 2 a 4 Pokémon (stats, tipos, habilidades y defensas). La comparación entre dos combinaciones de tipo sería propia de PokeTypes.
 
 **Qué:** Layout side-by-side que muestra dos Pokémon o dos combinaciones de tipo en paralelo: defensas, ofensas, stats base.
 
@@ -62,7 +63,7 @@ Jolly Nature
 
 ## 4. Generador de Equipo Aleatorio Balanceado
 
-**Seguimiento:** Sin clasificar.
+**Seguimiento:** Aplazada. Posible solape con PokeStudio: su matriz de funciones prevé, a largo plazo, generar equipos variados con IA.
 
 **Qué:** Dado un tier (OU, UU, etc.) y opcionalmente un tipo ancla, genera 6 Pokémon con cobertura defensiva complementaria.
 
@@ -86,7 +87,7 @@ Jolly Nature
 
 ## 6. Radar Chart del Equipo
 
-**Seguimiento:** Sin clasificar. Misma propuesta que «Team Radar Chart» en `ROADMAP.md`.
+**Seguimiento:** Aplazada. Posible solape con PokeStudio: su roadmap prevé el análisis de velocidad y roles del equipo, aunque no un radar. Misma propuesta que «Team Radar Chart» en `ROADMAP.md`.
 
 **Qué:** Visualización hexagonal (spider chart) del balance del equipo: velocidad, ataque, defensa, ataque especial, defensa especial, PS.
 
@@ -110,7 +111,7 @@ Jolly Nature
 
 ## 8. Selector de Generación / Formato
 
-**Seguimiento:** Sin clasificar. Misma propuesta que «Format & Generation Selection» en `ROADMAP.md`.
+**Seguimiento:** Aplazada. Posible solape con PokeStudio: ya permite elegir juego en su editor de equipos y prevé validar la legalidad por formato. La tabla de tipos por generación sería propia de PokeTypes. Misma propuesta que «Format & Generation Selection» en `ROADMAP.md`.
 
 **Qué:** Dropdown o toggle que limita el pokedex y la tabla de tipos a una generación específica (Gen 1–9) o formato competitivo (OU, UU, LC, BSS).
 
@@ -122,7 +123,7 @@ Jolly Nature
 
 ## 9. Infographic Generator
 
-**Seguimiento:** Sin clasificar. Misma propuesta que «Infographic Generator» en `ROADMAP.md`.
+**Seguimiento:** Aplazada. Sin solape directo: PokeStudio prevé compartir equipos, pero no exportarlos como imagen. Misma propuesta que «Infographic Generator» en `ROADMAP.md`.
 
 **Qué:** Exportar el análisis de tipo o el team builder como imagen PNG descargable.
 
