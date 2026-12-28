@@ -26,4 +26,5 @@ Calculadora de efectividades Pokémon (Gen 9), análisis de tipos, formas, habil
 - No publicar ni fusionar a main para probar.
 
 ## Dónde está cada cosa
-- Tareas: TODO.md; roadmap: ROADMAP.md. Motor: docs/type-engine.md; analítica: docs/analytics-events.md. Diccionario: docs/i18n/es-dictionary.csv. Estrategia de marketing: comprobar docs/Estrategia_Marketing.md antes de usarla.
+- Tareas: Linear, equipo Engineering (ENG), proyecto «PokeTypes». `TODO.md` conserva el historial y lo aplazado: no añadas tareas ahí.
+- Roadmap: ROADMAP.md. Motor: docs/type-engine.md; analítica: docs/analytics-events.md. Diccionario: docs/i18n/es-dictionary.csv. Estrategia de marketing: comprobar docs/Estrategia_Marketing.md antes de usarla.
